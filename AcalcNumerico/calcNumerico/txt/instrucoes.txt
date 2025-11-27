@@ -1,0 +1,10 @@
+# Escolha o método: bisseccao, secante, regula falsi, newton, mil
+a: x        # Para bisseccao e regula falsi
+b:             # Para bisseccao e regula falsi
+x0: x         # Para secante, newton e mil
+x1: y         # Para secante
+tolerancia: 1e-6
+maxIter: 100
+
+# Função a ser resolvida
+funcao: exp(-x^2) - cos(x) - sen(x)
